@@ -1,0 +1,44 @@
+**Welcome to the BTE Italia Bot Wiki!**
+
+Here's a list of all the commands the BTE italia bot can execute:
+
+**:robot: Moderation**
+ 
+`£ban <user>` - Bans a user from the server.
+ 
+`£unban <user>` - Unbans a user from the server.
+ 
+`£kick <user>` - Kicks a user from the server.
+ 
+`£userinfo <user>` - Gives information about a user in the server.
+ 
+`£serverinfo` - Gives information about the server.
+ 
+`£clear <amount 0-100>` - Purges amount of messages specified.
+ 
+`£banlist` - Gives a list of banned users from the server.
+ 
+`£listserver` - Gives a list of the servers the bot is in.
+ 
+`£setnickname <user> <nickname>` - Changes nickname of a user.
+ 
+`£avatar <user>` - Shows avatar/profile picture of a user.
+
+
+**:pick: Utilities**
+ 
+`£post <link/links>` - posts links in BTE Italia's #notifiche channel.
+ 
+`£messaggio <channel> <message>` - Will send message in the specified channel.
+ 
+`£reazione <message ID> <reaction>` - Will react to the message id with the emoji.
+ 
+
+**:partying_face: Fun**
+
+`£fact` - Gives a random fact in Italian.
+ 
+`£fact_en` - Gives a random fact in English.
+ 
+`£8ball <question>` - Gives a random response to the question.
+
