@@ -46,3 +46,9 @@ Here's a list of all the commands the BTE italia bot can execute:
  
 `£8ball <question>` - Gives a random response to the question.
 
+
+**:flag_it: BTE Italia Functions**
+
+`£valuta <Post ID> <User Minecraft IGN> <Points>` - Will evaluate the users build.
+
+`£unsafe_accetta_revisione <Discord Username> <Minecraft Username>` - Will approve builder application with typos.
