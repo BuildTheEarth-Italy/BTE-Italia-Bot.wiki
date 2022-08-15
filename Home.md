@@ -34,6 +34,8 @@ Here's a list of all the commands the BTE italia bot can execute:
 `£messaggio <channel> <message>` - Will send message in the specified channel.
  
 `£reazione <message ID> <reaction>` - Will react to the message id with the emoji.
+
+`£socials` - Will send BTE Italia's Socials.
  
 
 **:partying_face: Fun**
