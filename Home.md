@@ -52,6 +52,8 @@ Here's a list of all the commands the BTE italia bot can execute:
 
 `£ping` - Shows bots ping.
 
+`£kanyequote` - Gives random Kanye West quote.
+
 **🇮🇹 BTE Italia Functions** 
 
 `£valuta <Post ID> <User Minecraft IGN> <Points>` - Will evaluate the users build.
