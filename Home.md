@@ -54,6 +54,9 @@ Here's a list of all the commands the BTE italia bot can execute:
 
 `£kanyequote` - Gives random Kanye West quote.
 
+`£qrcode <content>` - Generates QR code of given content.
+
+
 **🇮🇹 BTE Italia Functions** 
 
 `£valuta <Post ID> <User Minecraft IGN> <Points>` - Will evaluate the users build.
