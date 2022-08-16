@@ -46,6 +46,9 @@ Here's a list of all the commands the BTE italia bot can execute:
  
 `£8ball <question>` - Gives a random response to the question.
 
+`£meteo <city>` - Gives weather information on the requested city.
+
+`£skin <nickname>` - Shows requested users minecraf skin.
 
 **🇮🇹 BTE Italia Functions** 
 
