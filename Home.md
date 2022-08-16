@@ -56,6 +56,10 @@ Here's a list of all the commands the BTE italia bot can execute:
 
 `£qrcode <content>` - Generates QR code of given content.
 
+`£covid <country>` - Gives Covid-19 stats of the specified country.
+
+`£wiki <content>` - Searches on Wikipedia content.
+
 
 **🇮🇹 BTE Italia Functions** 
 
