@@ -50,6 +50,8 @@ Here's a list of all the commands the BTE italia bot can execute:
 
 `£skin <nickname>` - Shows requested users minecraf skin.
 
+`£ping` - Shows bots ping.
+
 **🇮🇹 BTE Italia Functions** 
 
 `£valuta <Post ID> <User Minecraft IGN> <Points>` - Will evaluate the users build.
