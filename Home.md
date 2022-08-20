@@ -36,6 +36,12 @@ Here's a list of all the commands the BTE italia bot can execute:
 `£reazione <message ID> <reaction>` - Will react to the message id with the emoji.
 
 `£socials` - Will send BTE Italia's Socials.
+
+`£load <Cog>` - Will load cog.
+
+`£unload <Cog>` - Will unload cog.
+
+`£reload <Cog>` - Will reload cog.
  
 
 **:partying_face: Fun**
@@ -59,6 +65,16 @@ Here's a list of all the commands the BTE italia bot can execute:
 `£covid <country>` - Gives Covid-19 stats of the specified country.
 
 `£wiki <content>` - Searches on Wikipedia content.
+
+`£flip` - Will flip a coin.
+
+`£dadjoke` - Will say a random dad joke.
+
+`£f` - Will press F to pay respect.
+
+`£advice` - Will give random life advice.
+
+`£chucknorris` - Will give random chuck norris fact or quote.
 
 
 **🇮🇹 BTE Italia Functions** 
