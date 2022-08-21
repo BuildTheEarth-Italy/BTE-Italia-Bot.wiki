@@ -42,6 +42,7 @@ Here's a list of all the commands the BTE italia bot can execute:
 `£unload <Cog>` - Will unload cog.
 
 `£reload <Cog>` - Will reload cog.
+
  
 
 **:partying_face: Fun**
@@ -77,8 +78,16 @@ Here's a list of all the commands the BTE italia bot can execute:
 `£chucknorris` - Will give random chuck norris fact or quote.
 
 
+
 **🇮🇹 BTE Italia Functions** 
 
 `£valuta <Post ID> <User Minecraft IGN> <Points>` - Will evaluate the users build.
 
 `£unsafe_accetta_revisione <Discord Username> <Minecraft Username>` - Will approve builder application with typos.
+
+`£ip` - Will send BTE Italia server IP.
+
+`£staff` - Will send BTE Italias Staff list.
+
+`£progressi` - Will send BTE Italia progress map.
+
